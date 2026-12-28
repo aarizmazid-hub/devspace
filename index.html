@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AarizDev | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!--Main starting stuff-->
+
+  <header>
+    <a href="#home" class="logo"><span>Aariz</span>Dev</a>
+    <button id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><!--Navigation to home section-->
+      <a href="#about">About</a><!--Navigation to about section-->
+      <a href="#skills">Skills</a><!--Navigation to skills section-->
+      <a href="#projects">Projects</a><!--Navigation to projects section-->
+      <a href="#contact">Contact</a><!--Navigation to contact section-->
+    </nav>
+  </header>
+
+<!--Navigation-->
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <h1>Hi, I am <span>AarizDev</span></h1>
+        <p>Web developer in progress, building one project at a time.</p>
+        <a class="btn solid" href="#contact">Get in touch</a><!--Navigation to contact section-->
+        <a class="btn" href="#projects">View projects</a><!--Navigation to projects section-->
+      </div>
+<!--Starting Big Letters-->
+      <pre class="code" aria-hidden="true">const dev = {
+  name: "AarizDev",
+  stack: ["HTML", "CSS",
+          "Python", "JS"],
+  learning: true
+};</pre>
+    </section>
+<!--Image Not Image but like a code to make it like image-->
+    <section id="about">
+      <h2>About</h2>
+      <p>I’m Aariz, a developer who enjoys turning ideas into working websites. I’m currently learning JavaScript and Python while sharpening my HTML and CSS.</p>
+    </section>
+<!--About Section-->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML (Basic)</li><li>CSS (Basic)</li><li>Python (Learning)</li><li>JavaScript (Learning)</li>
+      </ul>
+    </section>
+<!--Skills Section-->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article>
+          <h3>DevSpace</h3>
+          <p>This portfolio website, built with HTML and CSS.</p>
+          <a href="https://github.com/aarizmazid-hub/devspace">Open on GitHub</a>
+        </article>
+<!--Project 1-->
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Have an idea or want to collaborate? Reach out.</p>
+      <a class="btn solid" href="https://github.com/aarizmazid-hub">GitHub</a>
+    </section>
+  </main>
+<!--Contact Section-->
+  <footer>© <span id="year">2026</span> AarizDev</footer>
+  <script src="script.js"></script>
+</body>
+</html>
