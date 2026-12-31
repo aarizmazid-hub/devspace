@@ -49,3 +49,5 @@ devspace/
 Built by Aariz as part of my journey into web development.
 
 More projects coming soon.
+
+LIVE: https://aarizmazid-hub.github.io/devspace/
